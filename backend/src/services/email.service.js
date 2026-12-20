@@ -76,7 +76,7 @@ async function sendReport(email, pdfPath) {
         <p style="font-size: 14px; color: #374151; margin: 0;">En créant votre propre boutique e-commerce, vous pourriez économiser des milliers d'euros de commissions eBay chaque année.</p>
       </div>
       <div style="text-align: center; margin: 24px 0;">
-        <a href="https://beassistnow.com" style="background: linear-gradient(135deg, #7c3aed, #6d28d9); color: white; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">Découvrir nos solutions →</a>
+        <a href="https://beassistscan.com/agence.html" style="background: linear-gradient(135deg, #7c3aed, #6d28d9); color: white; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">Découvrir nos solutions →</a>
       </div>
       <hr style="border: none; border-top: 1px solid #E5E7EB; margin: 24px 0;">
       <p style="text-align: center; color: #9CA3AF; font-size: 12px; margin: 0;">

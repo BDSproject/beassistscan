@@ -60,3 +60,14 @@ model Translation {
   @@unique([lang, key])
   @@index([lang])
 }
+
+model AgencyLead {
+  id             String   @id @default(cuid())
+  name           String?
+  email          String
+  storeName      String?
+  monthlyRevenue Float?
+  message        String?
+  source         String?
+  createdAt      DateTime @default(now())
+}

@@ -11,6 +11,7 @@ const notificationsRoutes = require('./routes/notifications.routes');
 const paymentRoutes = require('./routes/payment.routes');
 const authRoutes = require('./routes/auth.route');
 const i18nRoutes = require('./routes/i18n.routes');
+const agencyRoutes = require('./routes/agency.routes');
 
 // Trust proxy, obligatoire sur Railway
 const app = express();
@@ -234,6 +235,7 @@ app.use('/api/notifications', notificationsRoutes);
 app.use('/api/payment', paymentRoutes);
 app.use('/auth', authRoutes);
 app.use('/api/i18n', i18nRoutes);
+app.use('/api/agency', agencyRoutes);
 
 // Toutes les routes non-API inconnues renvoient une vraie 404 HTML
 app.get('*', (req, res) => {
