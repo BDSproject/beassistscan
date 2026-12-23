@@ -52,7 +52,7 @@ npx pm2 logs beassistscan --lines 20
 
 ---
 
-## 🚂 Railway CLI — Commandes essentielles
+## 🚂 Railway CLI, Commandes essentielles
 
 ### Authentification
 ```bash

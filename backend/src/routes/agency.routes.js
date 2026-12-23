@@ -12,7 +12,7 @@ function escapeHtml(s) {
   }[c]));
 }
 
-// POST /api/agency/quote — capture d'une demande de devis boutique e-commerce
+// POST /api/agency/quote, capture d'une demande de devis boutique e-commerce
 router.post('/quote', async (req, res) => {
   try {
     const { name, email, storeName, monthlyRevenue, message, source } = req.body || {};
@@ -38,14 +38,14 @@ router.post('/quote', async (req, res) => {
         <h1 style="color: #1e1b4b; margin: 0 0 8px; font-size: 20px;">🚀 Nouvelle demande de devis boutique</h1>
         <p style="color: #6B7280; margin: 0 0 20px;">Un vendeur eBay souhaite être accompagné pour créer sa boutique e-commerce.</p>
         <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
-          <tr><td style="padding: 8px; color: #6B7280; border-bottom: 1px solid #F3F4F6;">Nom</td><td style="padding: 8px; font-weight: bold; color: #111827; border-bottom: 1px solid #F3F4F6;">${escapeHtml(lead.name) || '—'}</td></tr>
+          <tr><td style="padding: 8px; color: #6B7280; border-bottom: 1px solid #F3F4F6;">Nom</td><td style="padding: 8px; font-weight: bold; color: #111827; border-bottom: 1px solid #F3F4F6;">${escapeHtml(lead.name) || ':'}</td></tr>
           <tr><td style="padding: 8px; color: #6B7280; border-bottom: 1px solid #F3F4F6;">Email</td><td style="padding: 8px; font-weight: bold; color: #111827; border-bottom: 1px solid #F3F4F6;">${escapeHtml(lead.email)}</td></tr>
-          <tr><td style="padding: 8px; color: #6B7280; border-bottom: 1px solid #F3F4F6;">Boutique</td><td style="padding: 8px; font-weight: bold; color: #111827; border-bottom: 1px solid #F3F4F6;">${escapeHtml(lead.storeName) || '—'}</td></tr>
-          <tr><td style="padding: 8px; color: #6B7280; border-bottom: 1px solid #F3F4F6;">CA mensuel</td><td style="padding: 8px; font-weight: bold; color: #111827; border-bottom: 1px solid #F3F4F6;">${lead.monthlyRevenue ? lead.monthlyRevenue + ' €/mois' : '—'}</td></tr>
+          <tr><td style="padding: 8px; color: #6B7280; border-bottom: 1px solid #F3F4F6;">Boutique</td><td style="padding: 8px; font-weight: bold; color: #111827; border-bottom: 1px solid #F3F4F6;">${escapeHtml(lead.storeName) || ':'}</td></tr>
+          <tr><td style="padding: 8px; color: #6B7280; border-bottom: 1px solid #F3F4F6;">CA mensuel</td><td style="padding: 8px; font-weight: bold; color: #111827; border-bottom: 1px solid #F3F4F6;">${lead.monthlyRevenue ? lead.monthlyRevenue + ' €/mois' : ':'}</td></tr>
           <tr><td style="padding: 8px; color: #6B7280; border-bottom: 1px solid #F3F4F6;">Source</td><td style="padding: 8px; color: #111827; border-bottom: 1px solid #F3F4F6;">${escapeHtml(lead.source)}</td></tr>
           <tr><td style="padding: 8px; color: #6B7280;" colspan="2">Message</td></tr>
         </table>
-        <p style="font-size: 14px; color: #374151; background: #F9FAFB; padding: 12px; border-radius: 8px; margin: 8px 0 0;">${escapeHtml(lead.message) || '—'}</p>
+        <p style="font-size: 14px; color: #374151; background: #F9FAFB; padding: 12px; border-radius: 8px; margin: 8px 0 0;">${escapeHtml(lead.message) || ':'}</p>
       </div>
     `;
 
@@ -62,7 +62,7 @@ router.post('/quote', async (req, res) => {
   }
 });
 
-// GET /api/agency/quotes — liste des leads (réservé à un éventuel back-office)
+// GET /api/agency/quotes, liste des leads (réservé à un éventuel back-office)
 router.get('/quotes', async (req, res) => {
   if (!req.session.userId) return res.status(401).json({ error: 'Non connecté' });
   const leads = await prisma.agencyLead.findMany({ orderBy: { createdAt: 'desc' } });

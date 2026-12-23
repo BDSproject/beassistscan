@@ -73,7 +73,7 @@ class EbayService {
         const header = isPkcs1 ? 'RSA PRIVATE KEY' : 'PRIVATE KEY';
         const pem = `-----BEGIN ${header}-----\n${chunks.join('\n')}\n-----END ${header}-----\n`;
 
-        // Décoder la clé (PKCS#8 : Ed25519 ou RSA — détection automatique)
+        // Décoder la clé (PKCS#8 : Ed25519 ou RSA, détection automatique)
         keyObject = crypto.createPrivateKey(pem);
       }
 

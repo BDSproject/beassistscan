@@ -7,7 +7,7 @@ const { sendVerificationEmail } = require('../services/email.service');
 const prisma = new PrismaClient();
 const router = express.Router();
 
-// Inscription — le compte doit être vérifié par email avant l'accès
+// Inscription, le compte doit être vérifié par email avant l'accès
 router.post('/register', async (req, res) => {
   try {
     const { email, password, firstName, lastName, storeName } = req.body;
@@ -89,7 +89,7 @@ router.post('/resend-verification', async (req, res) => {
   }
 });
 
-// Connexion Google — vérification du token côté serveur auprès de Google
+// Connexion Google, vérification du token côté serveur auprès de Google
 router.post('/google', async (req, res) => {
   try {
     const { credential } = req.body;

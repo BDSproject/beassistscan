@@ -266,7 +266,7 @@ const articles = [
       <h2>6. Visez le statut Vendeur Top Fiabilité</h2>
       <p>Les vendeurs les mieux notés bénéficient d'avantages concrets : meilleure visibilité dans les résultats, protections renforcées et parfois des réductions de frais. Soignez vos délais d'expédition, vos descriptions et votre service client pour atteindre ce statut.</p>
 
-      <h2>7. Mesurez pour réduire — la clé de tout</h2>
+      <h2>7. Mesurez pour réduire : la clé de tout</h2>
       <p>On ne réduit bien que ce qu'on mesure. La plupart des vendeurs n'ont qu'une vague idée de leurs frais réels : commissions, paiements, promotions, abonnements... C'est précisément là que BeassistScan intervient : connectez votre boutique et obtenez en 2 minutes un rapport détaillé de ce qu'eBay vous prélève vraiment, catégorie par catégorie.</p>`,
       en: `<p>On eBay, every sale costs you between <strong>10% and 17%</strong> of its price: the final value fee (8–15% depending on category) plus payment processing fees. On €40,000 of annual sales, that's <strong>€4,000–7,000</strong> gone every year.</p>
       <p>Good news: these fees are not set in stone. Here are 7 concrete strategies to cut them, ordered from simplest to most advanced.</p>
@@ -289,12 +289,12 @@ const articles = [
       <h2>6. Aim for Top Rated Seller status</h2>
       <p>Top-rated sellers get concrete advantages: better placement in results, stronger protections, and sometimes fee discounts. Take care of your shipping times, descriptions, and customer service to reach that status.</p>
 
-      <h2>7. Measure before you cut — the key to it all</h2>
+      <h2>7. Measure before you cut : the key to it all</h2>
       <p>You can only reduce what you measure. Most sellers have only a vague idea of their real fees: commissions, payments, promotions, subscriptions... That's exactly where BeassistScan comes in: connect your store and get a detailed report of what eBay actually charges you, category by category, in 2 minutes.</p>`,
     },
     verdict: {
       fr: `<p>Réduire ses frais eBay ne demande pas un changement radical, mais une suite de petites optimisations qui, cumulées, peuvent représenter <strong>2 à 5 points de marge</strong> en plus. Commencez par mesurer : vous saurez immédiatement où concentrer vos efforts.</p>`,
-      en: `<p>Cutting eBay fees doesn't require a radical change — just a series of small optimizations that, combined, can add <strong>2 to 5 points of margin</strong>. Start by measuring: you'll immediately know where to focus.</p>`,
+      en: `<p>Cutting eBay fees doesn't require a radical change, just a series of small optimizations that, combined, can add <strong>2 to 5 points of margin</strong>. Start by measuring: you'll immediately know where to focus.</p>`,
     },
     faqs: {
       fr: [
@@ -305,7 +305,7 @@ const articles = [
       en: [
         ["What is eBay's commission rate in 2026?", "eBay's final value fee generally ranges from 8% to 15% of the sale price depending on the category, plus roughly 2% in payment processing fees."],
         ['Are Promoted Listings mandatory?', 'No, they are optional. They only make sense on high-margin products where the extra ad cost is offset by the additional sales.'],
-        ['How can I know my exact eBay fees?', 'Connect your store to BeassistScan: you get a free, detailed report of your commissions, payment fees, and promotions — category by category — in 2 minutes.'],
+        ['How can I know my exact eBay fees?', 'Connect your store to BeassistScan: you get a free, detailed report of your commissions, payment fees, and promotions, category by category, in 2 minutes.'],
       ],
     },
   },
@@ -351,7 +351,7 @@ const articles = [
       <p>Les annonces sponsorisées apparaissent en meilleure position dans les résultats de recherche. Contrairement à une publicité classique, vous ne payez <strong>que si l'acheteur clique puis achète</strong> : eBay prélève alors un pourcentage du prix de vente (le « taux d'annonce »), en plus de la commission finale classique.</p>
 
       <h2>Combien ça coûte réellement ?</h2>
-      <p>Le taux d'annonce est dynamique et dépend de la concurrence, mais il se situe généralement entre <strong>2 % et 10 %</strong> du prix de vente. Il s'ajoute à la commission finale (8-15 %) et aux frais de paiement (~2 %). Sur un produit vendu 50 €, un Promoted Listing à 5 % vous coûte 2,50 € de plus — qui s'ajoutent aux 5 à 8 € déjà prélevés par eBay.</p>
+      <p>Le taux d'annonce est dynamique et dépend de la concurrence, mais il se situe généralement entre <strong>2 % et 10 %</strong> du prix de vente. Il s'ajoute à la commission finale (8-15 %) et aux frais de paiement (~2 %). Sur un produit vendu 50 €, un Promoted Listing à 5 % vous coûte 2,50 € de plus, qui s'ajoutent aux 5 à 8 € déjà prélevés par eBay.</p>
       <p>Au total, une vente promue peut vous coûter <strong>18 à 25 %</strong> du prix. C'est énorme.</p>
 
       <h2>Le calcul de rentabilité à faire</h2>
@@ -383,7 +383,7 @@ const articles = [
       <p>Promoted listings appear in better positions in search results. Unlike classic advertising, you <strong>only pay if the buyer clicks and then buys</strong>: eBay takes a percentage of the sale price (the "ad rate") on top of the normal final value fee.</p>
 
       <h2>How much does it actually cost?</h2>
-      <p>The ad rate is dynamic and depends on competition, but it usually sits between <strong>2% and 10%</strong> of the sale price. It stacks on top of the final value fee (8–15%) and payment fees (~2%). On a €50 product, a 5% Promoted Listing costs you €2.50 more — on top of the €5–8 eBay already takes.</p>
+      <p>The ad rate is dynamic and depends on competition, but it usually sits between <strong>2% and 10%</strong> of the sale price. It stacks on top of the final value fee (8–15%) and payment fees (~2%). On a €50 product, a 5% Promoted Listing costs you €2.50 more, on top of the €5–8 eBay already takes.</p>
       <p>In total, a promoted sale can cost you <strong>18–25%</strong> of the price. That's a lot.</p>
 
       <h2>The profitability calculation you should run</h2>
@@ -457,8 +457,8 @@ const articles = [
       en: 'eBay vs Amazon:<br><span class="text-purple-300">Which Platform in 2026?</span>',
     },
     subtitle: {
-      fr: 'Le comparatif complet pour choisir la marketplace qui maximisera vos marges — et éviter les pièges.',
-      en: 'The complete comparison to pick the marketplace that maximizes your margins — and avoid the traps.',
+      fr: 'Le comparatif complet pour choisir la marketplace qui maximisera vos marges, et éviter les pièges.',
+      en: 'The complete comparison to pick the marketplace that maximizes your margins, and avoid the traps.',
     },
     body: {
       fr: `<p>eBay ou Amazon ? C'est la question que se posent des milliers de vendeurs avant de se lancer. Les deux géants ont leurs forces et leurs faiblesses, et le bon choix dépend de votre produit, de votre budget et de votre stratégie.</p>
@@ -511,8 +511,8 @@ const articles = [
       <p>In short: <strong>Amazon</strong> for volume on new, standardized products; <strong>eBay</strong> to start fast, sell used or niche products, with a gentler learning curve. Many smart sellers use <strong>both in parallel</strong> to diversify their income.</p>`,
     },
     verdict: {
-      fr: `<p>Il n'y a pas de vainqueur absolu : <strong>Amazon brille sur le volume</strong>, <strong>eBay sur l'accessibilité et les niches</strong>. Quel que soit votre choix — ou si vous choisissez les deux — une chose est certaine : vous devez connaître précisément vos frais pour savoir si vous gagnez réellement de l'argent.</p>`,
-      en: `<p>There's no absolute winner: <strong>Amazon shines on volume</strong>, <strong>eBay on accessibility and niches</strong>. Whatever you choose — or if you choose both — one thing is certain: you must know your exact fees to know whether you're actually making money.</p>`,
+      fr: `<p>Il n'y a pas de vainqueur absolu : <strong>Amazon brille sur le volume</strong>, <strong>eBay sur l'accessibilité et les niches</strong>. Quel que soit votre choix, ou si vous choisissez les deux, une chose est certaine : vous devez connaître précisément vos frais pour savoir si vous gagnez réellement de l'argent.</p>`,
+      en: `<p>There's no absolute winner: <strong>Amazon shines on volume</strong>, <strong>eBay on accessibility and niches</strong>. Whatever you choose, or if you choose both, one thing is certain: you must know your exact fees to know whether you're actually making money.</p>`,
     },
     faqs: {
       fr: [
@@ -558,8 +558,8 @@ const articles = [
       en: 'Leaving eBay:<br><span class="text-purple-300">The Guide to Migrating to Your Own Store</span>',
     },
     subtitle: {
-      fr: 'Reprendre le contrôle de vos marges, de vos clients et de votre marque — sans perdre vos ventes en route.',
-      en: 'Take back control of your margins, your customers, and your brand — without losing sales along the way.',
+      fr: 'Reprendre le contrôle de vos marges, de vos clients et de votre marque, sans perdre vos ventes en route.',
+      en: 'Take back control of your margins, your customers, and your brand, without losing sales along the way.',
     },
     body: {
       fr: `<p>Vous vendez sur eBay depuis des années, et vous en avez assez de voir <strong>10 à 17 % de chaque vente</strong> partir en commissions. Vous rêvez d'une boutique à vous, avec vos clients, vos marges et votre marque. Bonne nouvelle : c'est possible, et de plus en plus de vendeurs franchissent le pas.</p>

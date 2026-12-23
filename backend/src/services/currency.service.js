@@ -30,7 +30,7 @@ async function fetchRates(base) {
       return data.rates;
     }
   } catch (err) {
-    console.warn(`⚠️ Taux de change indisponible pour ${base} (${err.message}) — fallback statique.`);
+    console.warn(`⚠️ Taux de change indisponible pour ${base} (${err.message}), fallback statique.`);
   }
   return FALLBACK[base] || { [base]: 1 };
 }
